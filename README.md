@@ -2,7 +2,7 @@
 
 An interactive business intelligence and customer analytics web application built with **Python, Pandas, Plotly, and Streamlit**. This project transforms raw transactional order logs into executive KPIs, behavioral customer segments, and operational insights.
 
-🔗 **Live Interactive Dashboard:** *(Paste your Streamlit Cloud link here once deployed)*
+🔗 **Live Interactive Dashboard:** *[Launch Dashboard](https://ecommerce-rfm-dashboard-o4qxsykdsdgidwhtxrxxw8.streamlit.app/)*
 
 ---
 
